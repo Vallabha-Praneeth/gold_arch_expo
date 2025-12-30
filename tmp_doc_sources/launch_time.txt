@@ -1,0 +1,1586 @@
+App startup time  |  App quality  |  Android Developers Skip to main content 
+
+Essentials 
+Build AI experiences 
+
+Build AI-powered Android apps with Gemini APIs and more. 
+
+Get started 
+
+Get started 
+
+Start by creating your first app. Go deeper with our training courses or explore app development on your own. 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Build apps that give your users seamless experiences from phones to tablets, watches, headsets, and more. 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Learn to build for your use case by following Google's prescriptive and opinionated guidance. 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Stay in touch with the latest releases throughout the year, join our preview programs, and give us your feedback. 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+Design & Plan 
+Excellent Experiences 
+
+Build the best experiences for your best users. 
+
+Learn more 
+
+UI Design 
+
+Design a beautiful user interface using Android best practices. 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Design robust, testable, and maintainable app logic and services. 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Plan for app quality and align with Play store guidelines. 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Safeguard users against threats and ensure a secure Android experience. 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+Develop 
+Gemini in Android Studio 
+
+Your AI development companion for Android development. 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Get the samples and docs for the features you need. 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Use the IDE to write and build your app, or create your own pipeline. 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Write code for form factors. Connect devices and share data. 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+Google Play 
+Play Console 
+
+Publish your app or game and grow your business on Google Play. 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Learn how to engage users, monitize, and secure your app. 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Develop and deliver games. Get tools, downloads, and samples. 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Tools for publishing, promoting, and managing your app. 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+Community / 
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 
+Android Studio Sign in 
+App quality 
+Overview Core value User experience Technical quality Privacy & Security 
+
+
+Essentials 
+More 
+
+
+Design & Plan 
+More 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Technical quality 
+
+Privacy & Security 
+
+
+Develop 
+More 
+
+
+Google Play 
+More 
+
+
+Community 
+
+Android Studio 
+
+Overview 
+
+Performance 
+
+App performance guide 
+
+Get your App Performance Score 
+
+Inspecting performance 
+About inspecting performance 
+
+Profile types and when each is helpful 
+
+Android Studio Profilers 
+
+Profiling and tracing 
+Choose the right profiling method 
+
+Capture real user data using ProfilingManager 
+Overview 
+
+How to capture a profile 
+App-driven profiling 
+
+Trigger-based profiling 
+
+
+Retrieve and analyze profiling data 
+
+Query ProfilingManager profiles 
+
+Set up a worker for profile uploading 
+
+Bulk trace analysis 
+
+Practical performance debugging example ANR 
+
+Profiling limitations 
+
+Debug commands for local profiling 
+
+
+System tracing 
+Overview 
+
+Capture trace 
+Capture a trace in Android Studio 
+
+Capture a trace on a device 
+
+Capture a trace from the command line 
+
+
+Navigate a report 
+
+Custom events 
+Define custom events 
+
+Custom trace events in native code 
+
+
+
+Inspect GPU rendering 
+
+
+Benchmarking 
+Benchmark your app 
+
+Macrobenchmark 
+Writing a benchmark 
+
+Capture the metrics 
+
+Control your app 
+
+Adding instrumentation arguments 
+
+
+Microbenchmark 
+About Microbenchmark 
+
+Write a benchmark 
+
+Profile a benchmark 
+
+Microbenchmark instrumentation arguments 
+
+Microbenchmark and Hilt 
+
+Building without Gradle 
+
+
+Benchmarking in CI 
+
+
+Measure performance 
+Overview 
+
+Examples 
+
+
+
+Improving performance 
+How to improve performance 
+
+Enable the R8 app optimizer 
+Enable app optimization 
+
+Use R8 in full mode 
+
+Choose libraries wisely 
+
+Adopt optimizations incrementally 
+
+Use keep rules 
+About keep rules 
+
+Add global options 
+
+Add keep rules 
+
+Follow best practices 
+
+Keep rule use cases and examples 
+
+
+Advanced configurations 
+Target a build variant 
+
+Customize which resources to keep 
+
+
+Test the optimization 
+
+Troubleshoot the optimization 
+
+Optimization for library authors 
+
+
+Baseline Profiles 
+About Baseline Profiles 
+
+Create Baseline Profiles 
+
+Create Baseline Profiles for a library 
+
+Configure Baseline Profile generation 
+
+Measure with Macrobenchmark library 
+
+Manually create and measure Baseline Profiles 
+
+Create Startup Profiles 
+
+Confirm Startup Profiles optimization 
+
+Debug Baseline Profiles 
+
+Case study - Android Calendar 
+
+
+App startup 
+Analyze and optimize app startup 
+
+Case study - Gmail Wear OS 
+
+App startup library 
+
+
+Guides 
+Set up your environment for testing 
+
+About background work ⍈ 
+
+Declare a device performance class 
+
+About App Standby Buckets 
+
+About app hibernation 
+
+Verify app behavior on the Android runtime (ART) 
+
+
+Solving common problems 
+App Startup 
+
+ANRs 
+Keep your app responsive 
+
+Diagnose and fix ANRs 
+
+Find the unresponsive thread 
+
+
+Rendering 
+Performance of rendering 
+
+Reducing overdraw 
+
+Performance and view hierarchies 
+
+Analyzing with profile GPU rendering 
+
+Improve layout performance 
+
+
+Memory 
+About memory management 
+
+Memory allocation among processes 
+
+Manage your app's memory 
+
+Processes and threads 
+
+
+Battery and power 
+Optimize for doze and app standby 
+
+Monitor the battery level and charging state 
+
+Monitor connectivity status and connection metering 
+
+Determining and monitor docking state and type 
+
+Profile battery usage with Batterystats and Battery Historian 
+
+Analyze power use with Battery Historian 
+
+Understand power management resource limits 
+
+Test power-related issues 
+
+Background optimizations 
+
+
+Reduce app size 
+
+Hardware acceleration 
+
+Best practices for SQLite performance 
+
+
+Performance best practices 
+
+
+Monitoring performance 
+About monitoring performance 
+
+Android vitals 
+About Android vitals 
+
+ANRs 
+
+Crashes 
+
+Slow Rendering 
+
+Slow Sessions 
+
+Low memory killers (LMKs) 
+
+Excessive Wake Locks 
+
+Stuck Partial Wake Locks 
+
+Excessive Wakeups 
+
+Excessive Background Wi-Fi Scans 
+
+Excessive Background Network Usage 
+
+Excessive Battery Usage 
+
+Permission Denials 
+
+App Startup Time 
+
+JankStats library 
+
+
+
+On Google Play 
+
+Android vitals 
+
+Healthy releases 
+
+Build AI experiences 
+
+Get started 
+
+Get started 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+
+Excellent Experiences 
+
+Learn more 
+
+UI Design 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+
+Gemini in Android Studio 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+Play Console 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+
+Android Developers 
+
+Design & Plan 
+
+App quality 
+
+Technical quality 
+
+App startup time Stay organized with collections Save and categorize content based on your preferences. 
+
+Users expect apps to load fast and be responsive. An app with a slow start time
+doesn't meet this expectation and can disappoint users. This sort of poor
+experience can cause a user to rate your app poorly on the Play store or even
+abandon your app altogether. 
+
+This page provides information to help optimize your app's launch time,
+including an overview of the internals of the launch process, how to profile
+startup performance, and some common start-time issues with tips on how to
+address them. 
+
+Understand the different app startup states 
+
+App launch can take place in one of three states: cold start, warm start, or hot
+start. Each state affects how long it takes for your app to become visible to
+the user. In a cold start, your app starts from scratch. In the other states,
+the system needs to bring the running app from the background to the foreground. 
+
+We recommend that you always optimize based on an assumption of a cold start.
+Doing so can improve the performance of warm and hot starts as well. 
+
+To optimize your app for fast startup, it's useful to understand what's
+happening at the system and app levels and how they interact in each of these
+states. 
+
+Two important metrics for determining app startup are time to initial display
+(TTID) and time to fully drawn (TTFD) . TTID is the time it takes to
+display the first frame, and TTFD is the time it takes for the app to become
+fully interactive. Both are equally important, because TTID lets the user know
+that the app is loading, and TTFD is when the app is actually useable. If either
+of these is too long, the user might exit your app before it even fully loads. 
+
+Cold start 
+
+A cold start refers to an app's starting from scratch. This means that until
+this start, the system's process creates the app's process. Cold starts happen
+in cases such as your app launching for the first time since the device booted
+or since the system killed the app. 
+
+This type of start presents the greatest challenge to minimizing startup time,
+because the system and app have more work to do than in the other launch states. 
+
+At the beginning of a cold start, the system has the three following tasks: 
+
+Load and launch the app. 
+
+Display a blank starting window for the app immediately after launch. 
+
+Create the app process . 
+
+As soon as the system creates the app process, the app process is responsible
+for the next stages: 
+
+Create the app object. 
+
+Launch the main thread. 
+
+Create the main activity. 
+
+Inflate views. 
+
+Layout the screen. 
+
+Perform the initial draw. 
+
+When the app process completes the first draw, the system process swaps out the
+displayed background window, replacing it with the main activity. At this point,
+the user can start using the app. 
+
+Figure 1 shows how the system and app processes hand off work between each
+other. 
+Figure 1. A visual representation of the important parts of
+    a cold app launch. 
+Performance issues can arise during creation of the app and creation of the
+activity. 
+
+App creation 
+
+When your app launches, the blank starting window remains on the screen until
+the system finishes drawing the app for the first time. At this point, the
+system process swaps the starting window for your app, letting the user interact
+with the app. 
+
+If you override Application.onCreate() in your own app, the system
+invokes the onCreate() method on your app object. Afterwards, the app spawns
+the main thread, also known as the UI thread , and tasks it with creating your
+main activity. 
+
+From this point, system- and app-level processes proceed in accordance with the app lifecycle stages . 
+
+Activity creation 
+
+After the app process creates your activity, the activity performs the following
+operations: 
+
+Initializes values. 
+
+Calls constructors. 
+
+Calls the callback method, such as Activity.onCreate() , appropriate
+to the current lifecycle state of the activity. 
+
+Typically, the onCreate() method has the greatest impact on load time,
+because it performs the work with the highest overhead: loading and inflating
+views and initializing the objects needed for the activity to run. 
+
+Warm start 
+
+A warm start encompasses a subset of the operations that take place during a
+cold start. At the same time, it represents more overhead than a hot start.
+There are many potential states that can be considered warm starts, such as the
+following: 
+
+
+The user backs out of your app but then re-launches it. The process might
+continue to run, but the app must recreate the activity from scratch using a
+call to onCreate() . 
+
+
+
+The system evicts your app from memory and then the user re-launches it. The
+process and the activity needs to restart, but the task can benefit somewhat
+from the saved instance state bundle passed into onCreate() . 
+
+
+Hot start 
+
+A hot start of your app has lower overhead than a cold start. In a hot start,
+the system brings your activity to the foreground. If all of your app's
+activities are still resident in memory, then the app can avoid repeating object
+initialization, layout inflation, and rendering. 
+
+However, if some memory is purged in response to memory trimming events, such as onTrimMemory() , then these objects need to be recreated in response to
+the hot start event. 
+
+A hot start displays the same on-screen behavior as a cold start scenario. The
+system process displays a blank screen until the app finishes rendering the
+activity. 
+
+Figure 2. A diagram with the various startup states
+  and their respective processes, each state beginning from the first frame
+  drawn. 
+
+How to identify app startup in Perfetto 
+
+To debug app startup issues, it's helpful to determine what exactly is included
+in the app startup phase. To identify the entire app startup phase in Perfetto , follow these steps: 
+
+
+In Perfetto, find the row with the Android App Startups derived metric. If
+you don't see it, try capturing a trace using the on-device system tracing
+app . 
+Figure 3. The Android App Startups derived metric slice in
+Perfetto. 
+
+
+Click the associated slice and press m to select the slice.
+Brackets appear around the slice and denote how long it took. The duration is
+also shown in the Current selection tab. 
+
+
+
+Pin the Android App Startups row by clicking on the pin icon, which is
+visible when you hold the pointer over the row. 
+
+
+
+Scroll to the row with the app in question and click the first cell to expand
+the row. 
+
+
+
+Zoom into the main thread, usually at the top, by pressing w (press s, a, d to zoom out, move left, and move right,
+respectively). 
+Figure 4. The Android App Startups derived metric slice next
+to the main thread of the app. 
+
+
+The derived metrics slice makes it easier to see what exactly is included in
+the app startup, so you can continue to debug in more detail. 
+
+
+Use metrics to inspect and improve startups 
+
+To properly diagnose startup time performance, you can track metrics that show
+how long it takes your app to start. Android provides several means of showing
+you that your app has a problem and helps you diagnose it. Android vitals can
+alert you that a problem is occurring, and diagnostic tools can help you
+diagnose the problem. 
+
+Benefits of utilizing startup metrics 
+
+Android uses the time to initial display (TTID) and time to full display
+(TTFD) metrics to optimize cold and warm app startups. Android Runtime (ART)
+uses the data from these metrics to efficiently precompile code for optimization
+of future startups. 
+
+Faster startups lead to more sustained user interaction with your app, which
+reduces instances of early exiting, restarting the instance, or navigating away
+to a different app. 
+
+Android vitals 
+
+Android vitals can help improve your app's performance by alerting you on the Play Console when your app's startup times are excessive. 
+
+Android vitals considers the following startup times for your app excessive: 
+
+Cold startup takes 5 seconds or longer. 
+
+Warm startup takes 2 seconds or longer. 
+
+Hot startup takes 1.5 seconds or longer. 
+
+Android vitals uses the time to initial display (TTID) metric. For
+information about how Google Play collects Android vitals data, see the Play
+Console documentation . 
+
+Time to initial display 
+
+Time to initial display (TTID) is the time it takes to display the first frame
+of the app's UI. This metric measures the time it takes for an app to produce
+its first frame, including process initialization during a cold start, activity
+creation during a cold or warm start, and displaying the first frame. Keeping
+your app's TTID low helps improve the user experience by letting users see your
+app launch quickly. TTID is reported automatically for every app by the Android
+Framework. When optimizing for app startup we recommend implementing reportFullyDrawn to get information up to TTFD . 
+
+TTID is measured as a time value that represents the total elapsed time that
+includes the following sequence of events: 
+
+Launching the process. 
+
+Initializing the objects. 
+
+Creating and initializing the activity. 
+
+Inflating the layout. 
+
+Drawing the app for the first time. 
+
+Retrieve TTID 
+
+To find TTID, search in the Logcat command-line tool for an output line
+containing a value called Displayed . This value is the TTID and looks similar
+to the following example, in which TTID is 3s534ms: 
+ActivityManager: Displayed com.android.myexample/.StartupTiming: +3s534ms 
+To find TTID in Android Studio, disable the filters in your Logcat view from the
+filter drop-down, and then find the Displayed time, as shown in figure 5.
+Disabling the filters is necessary because the system server, not the app
+itself, serves this log. 
+Figure 5. Disabled filters and the Displayed value in logcat. 
+The Displayed metric in the Logcat output doesn't necessarily capture the
+amount of time until all resources are loaded and displayed. It leaves out
+resources that aren't referenced in the layout file or that the app creates as
+part of object initialization. It excludes these resources because loading them
+is an inline process and it doesn't block the app's initial display. 
+
+Sometimes the Displayed line in the Logcat output contains an additional field
+for total time. For example: 
+ActivityManager: Displayed com.android.myexample/.StartupTiming: +3s534ms (total +1m22s643ms) 
+In this case, the first time measurement is only for the activity that is first
+drawn. The total time measurement begins at the app process start and can
+include another activity that is started first but doesn't display anything to
+the screen. The total time measurement is only shown when there is a
+difference between the single activity and total startup times. 
+
+We recommend using Logcat in Android Studio, but If you're not using Android
+Studio, you can also measure TTID by running your app with the adb shell
+activity manager command . Here's an example: 
+adb [-d|-e|-s <serialNumber>] shell am start -S -W
+com.example.app/.MainActivity
+-c android.intent.category.LAUNCHER
+-a android.intent.action.MAIN 
+The Displayed metric appears in the Logcat output as before. Your terminal
+window displays the following: 
+Starting: Intent
+Activity: com.example.app/.MainActivity
+ThisTime: 2044
+TotalTime: 2044
+WaitTime: 2054
+Complete 
+The -c and -a arguments are optional and let you specify <category> and <action> . 
+
+Time to full display 
+
+Time to full display (TTFD) is the time it takes for an app to become
+interactive for the user. It is reported as the time it takes to display the
+first frame of the app's UI, as well as the content that loads asynchronously
+after the initial frame is displayed. Generally, this is primary content loaded
+from the network or disk, as reported by the app. In other words, TTFD includes
+TTID as well as the time it takes for the app to be usable. Keeping your app's
+TTFD low helps improve the user experience by letting users interact with your
+app quickly. 
+
+The system determines TTID when Choreographer calls the activity's onDraw() method, and when it knows it calls this for the first time.
+However, the system doesn't know when to determine TTFD because every app
+behaves differently. To determine TTFD, the app needs to signal to the system
+when it reaches the fully drawn state. 
+
+Retrieve TTFD 
+
+To find TTFD, signal the fully drawn state by calling the reportFullyDrawn() method of the ComponentActivity . The reportFullyDrawn method reports when the app is fully drawn and in a usable
+state. The TTFD is the time elapsed from when the system receives the app launch
+intent to when reportFullyDrawn() is called. If you don't call reportFullyDrawn() , no TTFD value is reported. 
+
+To measure TTFD, call reportFullyDrawn() after you completely draw the UI and
+all of the data. Don't call reportFullyDrawn() before the first activity's
+window is first drawn and displayed as measured by the system, because then the
+system reports the system measured time. In other words, if you call reportFullyDrawn() before the system detects TTID, the system reports both
+TTID and TTFD as the same value, and this value is the TTID value. 
+
+When you use reportFullyDrawn() , Logcat displays an output like the following
+example, in which the TTFD is 1s54ms: 
+system_process I/ActivityManager: Fully drawn {package}/.MainActivity: +1s54ms 
+The Logcat output sometimes includes a total time, as discussed in Time to
+initial display . 
+
+If your display times are slower than you want, you can try to identify the
+bottlenecks in the startup process. 
+
+You can use reportFullyDrawn() to signal the fully drawn state in basic cases
+where you're aware that the fully drawn state is achieved. However, in cases
+where background threads must complete background work before the fully drawn
+state is achieved, you need to delay reportFullyDrawn() for a more accurate
+TTFD measurement. To learn how to delay reportFullyDrawn() , see the following
+section. 
+Improve startup timing accuracy 
+If your app is performing lazy loading and the initial display doesn't include
+all resources, such as when your app is fetching images from the network, you
+might want to delay calling reportFullyDrawn until after your app becomes
+usable so that you can include the list population as part of your benchmark
+timing. 
+
+For example, if the UI contains a dynamic list, such as a RecyclerView or lazy list, this might be populated by a background task that completes after
+the list is first drawn and, therefore, after the UI is marked as fully drawn.
+In such cases, the list population isn't included in the benchmarking. 
+
+To include the list population as part of your benchmark timing, get the FullyDrawnReporter by using getFullyDrawnReporter() , and add a
+reporter to it in your app code. Release the reporter after the background task
+finishes populating the list. 
+
+FullyDrawnReporter doesn't call the reportFullyDrawn() method until all
+added reporters are released. By adding a reporter until the background process
+completes, the timings also include the amount of time it takes to populate the
+list in the startup timing data. This doesn't change the app's behavior for the
+user, but it lets the timing startup data include the time it takes to populate
+the list. reportFullyDrawn() isn't called until all of the tasks are
+completed, regardless of the order. 
+
+The following example shows how you can run multiple background tasks
+concurrently, with each registering its own reporter: 
+
+Kotlin 
+class MainActivity : ComponentActivity () { sealed interface ActivityState { data object LOADING : ActivityState data object LOADED : ActivityState } override fun onCreate ( savedInstanceState : Bundle?) { super . onCreate ( savedInstanceState ) setContent { var activityState by remember { mutableStateOf ( ActivityState . LOADING as ActivityState ) } fullyDrawnReporter . addOnReportDrawnListener { activityState = ActivityState . LOADED } ReportFullyDrawnTheme { when ( activityState ) { is ActivityState . LOADING - > { // Display the loading UI. } is ActivityState . LOADED - > { // Display the full UI. } } } SideEffect { fullyDrawnReporter . addReporter () lifecycleScope . launch ( Dispatchers . IO ) { // Perform the background operation. fullyDrawnReporter . removeReporter () } fullyDrawnReporter . addReporter () lifecycleScope . launch ( Dispatchers . IO ) { // Perform the background operation. fullyDrawnReporter . removeReporter () } } } } } 
+Java 
+public class MainActivity extends ComponentActivity { private FullyDrawnReporter fullyDrawnReporter ; @Override protected void onCreate ( @Nullable Bundle savedInstanceState ) { super . onCreate ( savedInstanceState ); fullyDrawnReporter = getFullyDrawnReporter (); fullyDrawnReporter . addOnReportDrawnListener (() - > { // Trigger the UI update. return Unit . INSTANCE ; }); new Thread ( new Runnable () { @Override public void run () { fullyDrawnReporter . addReporter (); // Do the background work. fullyDrawnReporter . removeReporter (); } }). start (); new Thread ( new Runnable () { @Override public void run () { fullyDrawnReporter . addReporter (); // Do the background work. fullyDrawnReporter . removeReporter (); } }). start (); } } 
+If your app uses Jetpack Compose, you can use the following APIs to indicate
+fully drawn state: 
+
+ReportDrawn : indicates that your composable is immediately ready for
+interaction. 
+
+ReportDrawnWhen : takes a predicate, such as list.count > 0 , to
+indicate when your composable is ready for interaction. 
+
+ReportDrawnAfter : takes a suspending method that, once completed,
+indicates that your composable is ready for interaction. 
+Identify bottlenecks 
+To look for bottlenecks, you can use the Android Studio CPU Profiler. For more
+information, see Inspect CPU activity with CPU Profiler . 
+
+You can also gain insight into potential bottlenecks through inline tracing
+inside of your apps' and activities' onCreate() methods. To learn about inline
+tracing, see the documentation for the Trace functions and the overview
+of system tracing . 
+
+Solve common issues 
+
+This section discusses several issues that often affect app startup performance.
+These issues mainly concern initializing app and activity objects, as well as
+the loading of screens. 
+
+Heavy app initialization 
+
+Launch performance can suffer when your code overrides the Application object
+and executes heavy work or complex logic when initializing that object. Your app
+might waste time during startup if your Application subclasses perform
+initializations that don't need to be done yet. 
+
+Some initializations might be completely unnecessary, such as when initializing
+state information for the main activity when the app is actually started up in
+response to an intent. With an intent, the app uses only a subset
+of the previously initialized state data. 
+
+Other challenges during app initialization include garbage collection events
+that are impactful or numerous, or disk I/O happening concurrently with
+initialization, which further blocks the initialization process. Garbage
+collection is especially a consideration with the Dalvik runtime; the Android
+Runtime (ART) performs garbage collection concurrently, minimizing that
+operation's impact. 
+
+Diagnose the problem 
+
+You can use method tracing or inline tracing to try to diagnose the problem. 
+Method tracing 
+Running the CPU Profiler reveals that the callApplicationOnCreate() method eventually calls your com.example.customApplication.onCreate method. If
+the tool shows that these methods are taking a long time to finish executing,
+explore further to see what work is occurring there. 
+Inline tracing 
+Use inline tracing to investigate likely culprits, including the following: 
+
+Your app's initial onCreate() function. 
+
+Any global singleton objects your app initializes. 
+
+Any disk I/O, deserialization, or tight loops that might be occurring during
+the bottleneck. 
+
+Solutions to the problem 
+
+Whether the problem lies with unnecessary initializations or with disk I/O, the
+solution is lazy initialization. In other words, only initialize objects that
+are immediately needed. Instead of creating global static objects, move to a
+singleton pattern where the app initializes objects only the first time it needs
+them. 
+
+Also, consider using a dependency injection framework like Hilt that
+creates objects and dependencies when they are injected for the first time. 
+
+If your app uses content providers to initialize app components at startup,
+consider using the App Startup library instead. 
+
+Heavy activity initialization 
+
+Activity creation often entails a lot of high-overhead work. Often, there are
+opportunities to optimize this work to achieve performance improvements. Such
+common issues include the following: 
+
+Inflating large or complex layouts. 
+
+Blocking screen drawing on disk, or network I/O. 
+
+Loading and decoding bitmaps. 
+
+Rasterizing VectorDrawable objects. 
+
+Initialization of other subsystems of the activity. 
+
+Diagnose the problem 
+
+In this case, as well, both method tracing and inline tracing can be useful. 
+Method tracing 
+When using the CPU Profiler, pay attention to your app's Application subclass constructors and com.example.customApplication.onCreate() methods. 
+
+If the tool shows that these methods are taking a long time to finish executing,
+explore further to see what work is occurring there. 
+Inline tracing 
+Use inline tracing to investigate likely culprits, including the following: 
+
+Your app's initial onCreate() function. 
+
+Any global singleton objects it initializes. 
+
+Any disk I/O, deserialization, or tight loops that might be occurring during
+the bottleneck. 
+
+Solutions to the problem 
+
+There are many potential bottlenecks, but two common problems and remedies are
+as follows: 
+
+The larger your view hierarchy, the more time the app takes to inflate it. Two
+steps you can take to address this issue are the following: 
+Flatten your view hierarchy by reducing redundant or nested layouts. 
+
+Don't inflate parts of the UI that don't need to be visible during launch.
+Instead, use a ViewStub object as a placeholder for sub-hierarchies
+that the app can inflate at a more appropriate time. 
+
+
+Having all of your resource initialization on the main thread can also slow
+down startup. You can address this issue as follows: 
+Move all resource initialization so that the app can perform it lazily on a
+different thread. 
+
+Let the app load and display your views, and then later update visual
+properties that are dependent on bitmaps and other resources. 
+
+
+Custom splash screens 
+
+You might see extra time added during startup if you previously used one of
+the following methods to implement a custom splash screen in Android 11 (API
+level 30) or earlier: 
+
+Using the windowDisablePreview theme attribute to turn off the initial
+blank screen drawn by the system during launch. 
+
+Using a dedicated Activity . 
+
+Starting with Android 12, migrating to the SplashScreen API is required.
+This API enables a faster startup time and lets you tweak your splash screen in
+the following ways: 
+
+Set a theme to change the splash screen's appearance. 
+
+Control how long the splash screen is displayed with windowSplashScreenAnimationDuration . 
+
+Customize the splash screen animation , and gracefully handle the
+animation for dismissing the splash screen. 
+
+Furthermore, the compat library backports the SplashScreen API to enable
+backward-compatibility and to create a consistent look and feel for splash
+screen display across all Android versions. 
+
+See the Splash screen migration guide for details. 
+
+Recommended for you 
+
+Note: link text is displayed when JavaScript is off 
+
+Slow rendering 
+
+Capture Macrobenchmark metrics 
+
+Create Baseline Profiles{:#creating-profile-rules} 
+Previous arrow_back Permission Denials 
+Content and code samples on this page are subject to the licenses described in the Content License . Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates. 
+
+Last updated 2025-05-22 UTC. 
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2025-05-22 UTC."],[],[]] 
+X Follow @AndroidDev on X 
+
+YouTube Check out Android Developers on YouTube 
+
+LinkedIn Connect with the Android Developers community on LinkedIn 
+
+
+More Android 
+
+Android 
+
+Android for Enterprise 
+
+Security 
+
+Source 
+
+News 
+
+Blog 
+
+Podcasts 
+
+
+
+Discover 
+
+Gaming 
+
+Machine Learning 
+
+Health & Fitness 
+
+Camera & Media 
+
+Privacy 
+
+5G 
+
+
+
+Android Devices 
+
+Large screens 
+
+Wear OS 
+
+ChromeOS devices 
+
+Android for cars 
+
+Android TV 
+
+
+
+Releases 
+
+Android 15 
+
+Android 14 
+
+Android 13 
+
+Android 12 
+
+Android 11 
+
+Android 10 
+
+Pie 
+
+
+
+Documentation and Downloads 
+
+Android Studio guide 
+
+Developers guides 
+
+API reference 
+
+Download Studio 
+
+Android NDK 
+
+
+
+Support 
+
+Report platform bug 
+
+Report documentation bug 
+
+Google Play support 
+
+Join research studies 
+
+
+Android 
+
+Chrome 
+
+Firebase 
+
+Google Cloud Platform 
+
+All products 
+
+Privacy 
+
+License 
+
+Brand guidelines 
+
+Manage cookies 
+
+Get news and tips by email Subscribe 
+
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 

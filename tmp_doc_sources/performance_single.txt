@@ -1,0 +1,1092 @@
+App performance guide  |  App quality  |  Android Developers Skip to main content 
+
+Essentials 
+Build AI experiences 
+
+Build AI-powered Android apps with Gemini APIs and more. 
+
+Get started 
+
+Get started 
+
+Start by creating your first app. Go deeper with our training courses or explore app development on your own. 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Build apps that give your users seamless experiences from phones to tablets, watches, headsets, and more. 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Learn to build for your use case by following Google's prescriptive and opinionated guidance. 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Stay in touch with the latest releases throughout the year, join our preview programs, and give us your feedback. 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+Design & Plan 
+Excellent Experiences 
+
+Build the best experiences for your best users. 
+
+Learn more 
+
+UI Design 
+
+Design a beautiful user interface using Android best practices. 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Design robust, testable, and maintainable app logic and services. 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Plan for app quality and align with Play store guidelines. 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Safeguard users against threats and ensure a secure Android experience. 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+Develop 
+Gemini in Android Studio 
+
+Your AI development companion for Android development. 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Get the samples and docs for the features you need. 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Use the IDE to write and build your app, or create your own pipeline. 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Write code for form factors. Connect devices and share data. 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+Google Play 
+Play Console 
+
+Publish your app or game and grow your business on Google Play. 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Learn how to engage users, monitize, and secure your app. 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Develop and deliver games. Get tools, downloads, and samples. 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Tools for publishing, promoting, and managing your app. 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+Community / 
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 
+Android Studio Sign in 
+App quality 
+Overview Core value User experience Technical quality Privacy & Security 
+
+
+Essentials 
+More 
+
+
+Design & Plan 
+More 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Technical quality 
+
+Privacy & Security 
+
+
+Develop 
+More 
+
+
+Google Play 
+More 
+
+
+Community 
+
+Android Studio 
+
+Overview 
+
+Performance 
+
+App performance guide 
+
+Get your App Performance Score 
+
+Inspecting performance 
+About inspecting performance 
+
+Profile types and when each is helpful 
+
+Android Studio Profilers 
+
+Profiling and tracing 
+Choose the right profiling method 
+
+Capture real user data using ProfilingManager 
+Overview 
+
+How to capture a profile 
+App-driven profiling 
+
+Trigger-based profiling 
+
+
+Retrieve and analyze profiling data 
+
+Query ProfilingManager profiles 
+
+Set up a worker for profile uploading 
+
+Bulk trace analysis 
+
+Practical performance debugging example ANR 
+
+Profiling limitations 
+
+Debug commands for local profiling 
+
+
+System tracing 
+Overview 
+
+Capture trace 
+Capture a trace in Android Studio 
+
+Capture a trace on a device 
+
+Capture a trace from the command line 
+
+
+Navigate a report 
+
+Custom events 
+Define custom events 
+
+Custom trace events in native code 
+
+
+
+Inspect GPU rendering 
+
+
+Benchmarking 
+Benchmark your app 
+
+Macrobenchmark 
+Writing a benchmark 
+
+Capture the metrics 
+
+Control your app 
+
+Adding instrumentation arguments 
+
+
+Microbenchmark 
+About Microbenchmark 
+
+Write a benchmark 
+
+Profile a benchmark 
+
+Microbenchmark instrumentation arguments 
+
+Microbenchmark and Hilt 
+
+Building without Gradle 
+
+
+Benchmarking in CI 
+
+
+Measure performance 
+Overview 
+
+Examples 
+
+
+
+Improving performance 
+How to improve performance 
+
+Enable the R8 app optimizer 
+Enable app optimization 
+
+Use R8 in full mode 
+
+Choose libraries wisely 
+
+Adopt optimizations incrementally 
+
+Use keep rules 
+About keep rules 
+
+Add global options 
+
+Add keep rules 
+
+Follow best practices 
+
+Keep rule use cases and examples 
+
+
+Advanced configurations 
+Target a build variant 
+
+Customize which resources to keep 
+
+
+Test the optimization 
+
+Troubleshoot the optimization 
+
+Optimization for library authors 
+
+
+Baseline Profiles 
+About Baseline Profiles 
+
+Create Baseline Profiles 
+
+Create Baseline Profiles for a library 
+
+Configure Baseline Profile generation 
+
+Measure with Macrobenchmark library 
+
+Manually create and measure Baseline Profiles 
+
+Create Startup Profiles 
+
+Confirm Startup Profiles optimization 
+
+Debug Baseline Profiles 
+
+Case study - Android Calendar 
+
+
+App startup 
+Analyze and optimize app startup 
+
+Case study - Gmail Wear OS 
+
+App startup library 
+
+
+Guides 
+Set up your environment for testing 
+
+About background work ⍈ 
+
+Declare a device performance class 
+
+About App Standby Buckets 
+
+About app hibernation 
+
+Verify app behavior on the Android runtime (ART) 
+
+
+Solving common problems 
+App Startup 
+
+ANRs 
+Keep your app responsive 
+
+Diagnose and fix ANRs 
+
+Find the unresponsive thread 
+
+
+Rendering 
+Performance of rendering 
+
+Reducing overdraw 
+
+Performance and view hierarchies 
+
+Analyzing with profile GPU rendering 
+
+Improve layout performance 
+
+
+Memory 
+About memory management 
+
+Memory allocation among processes 
+
+Manage your app's memory 
+
+Processes and threads 
+
+
+Battery and power 
+Optimize for doze and app standby 
+
+Monitor the battery level and charging state 
+
+Monitor connectivity status and connection metering 
+
+Determining and monitor docking state and type 
+
+Profile battery usage with Batterystats and Battery Historian 
+
+Analyze power use with Battery Historian 
+
+Understand power management resource limits 
+
+Test power-related issues 
+
+Background optimizations 
+
+
+Reduce app size 
+
+Hardware acceleration 
+
+Best practices for SQLite performance 
+
+
+Performance best practices 
+
+
+Monitoring performance 
+About monitoring performance 
+
+Android vitals 
+About Android vitals 
+
+ANRs 
+
+Crashes 
+
+Slow Rendering 
+
+Slow Sessions 
+
+Low memory killers (LMKs) 
+
+Excessive Wake Locks 
+
+Stuck Partial Wake Locks 
+
+Excessive Wakeups 
+
+Excessive Background Wi-Fi Scans 
+
+Excessive Background Network Usage 
+
+Excessive Battery Usage 
+
+Permission Denials 
+
+App Startup Time 
+
+JankStats library 
+
+
+
+On Google Play 
+
+Android vitals 
+
+Healthy releases 
+
+Build AI experiences 
+
+Get started 
+
+Get started 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+
+Excellent Experiences 
+
+Learn more 
+
+UI Design 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+
+Gemini in Android Studio 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+Play Console 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+
+Android Developers 
+
+Design & Plan 
+
+App quality 
+
+Technical quality 
+Stay organized with collections Save and categorize content based on your preferences. 
+App performance guide 
+
+This guide provides an overview of libraries, tools, and best practices you can
+  use to inspect, improve, and monitor performance on Android. 
+
+
+Users want apps to launch quickly, render smoothly, and require little memory
+  and battery usage. This guide's sections provide information and insights into tools,
+  libraries, and best practices that help you achieve better app performance. 
+Featured 
+Get your App Performance Score 
+Take the app performance quiz to get your App Performance Score. Each score comes with actionable insights, evaluations and recommendations to improve your app's performance. Get your score 
+Inspect performance 
+Learn about inspecting app performance during development. Learn more 
+Improve performance 
+Improve app performance where it matters the most—in production. Learn more 
+Monitor performance 
+Monitor your app's performance in production to learn about potential bottlenecks. Learn more Featured 
+Improve performance with Baseline Profiles 
+Implementing Baseline Profiles is the quickest, most efficient way to realize performance improvements in your app. Learn more Featured 
+Improve app startup with DEX layout optimizations 
+With DEX layout optimizations, you can improve the locality of code used during startup, reducing the number of major page faults. Learn more 
+Featured samples 
+
+Macrobenchmark 
+Use the Macrobenchmark sample library for testing application startup and runtime performance cases, such as scrolling a RecyclerView to measure jank. Sample 
+Microbenchmark 
+Use the Benchmark library to benchmark code and UI from library modules. Sample 
+JankStats 
+Use the JankStats library to monitor performance on your app. Sample 
+Latest news and videos 
+View all news & videos 
+More resources 
+View all news & videos 
+Content and code samples on this page are subject to the licenses described in the Content License . Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates. 
+
+Last updated 2025-01-14 UTC. 
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2025-01-14 UTC."],[],[]] 
+X Follow @AndroidDev on X 
+
+YouTube Check out Android Developers on YouTube 
+
+LinkedIn Connect with the Android Developers community on LinkedIn 
+
+
+More Android 
+
+Android 
+
+Android for Enterprise 
+
+Security 
+
+Source 
+
+News 
+
+Blog 
+
+Podcasts 
+
+
+
+Discover 
+
+Gaming 
+
+Machine Learning 
+
+Health & Fitness 
+
+Camera & Media 
+
+Privacy 
+
+5G 
+
+
+
+Android Devices 
+
+Large screens 
+
+Wear OS 
+
+ChromeOS devices 
+
+Android for cars 
+
+Android TV 
+
+
+
+Releases 
+
+Android 15 
+
+Android 14 
+
+Android 13 
+
+Android 12 
+
+Android 11 
+
+Android 10 
+
+Pie 
+
+
+
+Documentation and Downloads 
+
+Android Studio guide 
+
+Developers guides 
+
+API reference 
+
+Download Studio 
+
+Android NDK 
+
+
+
+Support 
+
+Report platform bug 
+
+Report documentation bug 
+
+Google Play support 
+
+Join research studies 
+
+
+Android 
+
+Chrome 
+
+Firebase 
+
+Google Cloud Platform 
+
+All products 
+
+Privacy 
+
+License 
+
+Brand guidelines 
+
+Manage cookies 
+
+Get news and tips by email Subscribe 
+
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 

@@ -1,0 +1,900 @@
+Test apps on Android  |  Test your app on Android  |  Android Developers Skip to main content 
+
+Essentials 
+Build AI experiences 
+
+Build AI-powered Android apps with Gemini APIs and more. 
+
+Get started 
+
+Get started 
+
+Start by creating your first app. Go deeper with our training courses or explore app development on your own. 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Build apps that give your users seamless experiences from phones to tablets, watches, headsets, and more. 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Learn to build for your use case by following Google's prescriptive and opinionated guidance. 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Stay in touch with the latest releases throughout the year, join our preview programs, and give us your feedback. 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+Design & Plan 
+Excellent Experiences 
+
+Build the best experiences for your best users. 
+
+Learn more 
+
+UI Design 
+
+Design a beautiful user interface using Android best practices. 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Design robust, testable, and maintainable app logic and services. 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Plan for app quality and align with Play store guidelines. 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Safeguard users against threats and ensure a secure Android experience. 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+Develop 
+Gemini in Android Studio 
+
+Your AI development companion for Android development. 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Get the samples and docs for the features you need. 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Use the IDE to write and build your app, or create your own pipeline. 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Write code for form factors. Connect devices and share data. 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+Google Play 
+Play Console 
+
+Publish your app or game and grow your business on Google Play. 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Learn how to engage users, monitize, and secure your app. 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Develop and deliver games. Get tools, downloads, and samples. 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Tools for publishing, promoting, and managing your app. 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+Community / 
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 
+Android Studio Sign in 
+Test your app on Android 
+
+
+
+Essentials 
+More 
+
+
+Design & Plan 
+More 
+
+
+Develop 
+More 
+
+
+Google Play 
+More 
+
+
+Community 
+
+Android Studio 
+
+Test your Android app 
+
+About testing your Android app 
+
+Fundamentals 
+Fundamentals of testing Android apps 
+
+What to test in Android 
+
+Using test doubles in Android 
+
+Testing strategies 
+
+
+Local tests 
+Build local tests 
+
+Robolectric 
+
+
+Instrumented tests 
+Build instrumented tests 
+
+Big test stability 
+
+Performance testing 
+
+AndroidX test libraries 
+Set up project for AndroidX Test 
+
+JUnit4 rules with AndroidX Test 
+
+AndroidJUnitRunner 
+
+
+
+UI tests 
+Overview 
+
+Behavior UI tests 
+
+Screenshot tests 
+
+
+Continuous integration 
+Basics 
+
+Types of automation 
+
+Common features 
+
+
+Espresso 
+Espresso 
+
+Espresso basics 
+
+Espresso setup instructions 
+
+Espresso cheat sheet 
+
+Espresso idling resources 
+
+Espresso-Intents 
+
+Espresso lists 
+
+Multiprocess Espresso 
+
+Espresso recipes 
+
+Espresso Web 
+
+Accessibility checking 
+
+Additional Resources for Espresso 
+
+
+Testing different screen sizes 
+Overview 
+
+Libraries and tools 
+
+
+Testing other components 
+Test content providers 
+
+Test your service 
+
+Write automated tests with UI Automator 
+
+Use the UI Automator legacy API 
+
+
+Build AI experiences 
+
+Get started 
+
+Get started 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+
+Excellent Experiences 
+
+Learn more 
+
+UI Design 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+
+Gemini in Android Studio 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+Play Console 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+
+Android Developers 
+
+Develop 
+
+Test your app on Android 
+Stay organized with collections Save and categorize content based on your preferences. 
+Test apps on Android Part of Android Jetpack . 
+
+Testing your app is an integral part of the app development process. By running
+tests against your app consistently, you can verify your app's correctness,
+functional behavior, and usability before you release it publicly. 
+
+Testing also offers the following advantages: 
+
+Rapid feedback on failures. 
+
+Early failure detection in the development cycle. 
+
+Safer code refactoring , allowing you to optimize code without worrying
+about regressions. 
+
+Stable development velocity , helping you minimize technical debt. 
+
+Documentation 
+
+The documentation covers best practices around testing Android apps: 
+
+Fundamentals of testing Android apps 
+
+Build local unit tests that run on the host 
+
+Build instrumented tests that run on devices or emulators 
+
+Verify UIs with Behavior and Screenshot tests 
+
+Test different screen sizes 
+
+Additional resources 
+
+For more information about testing on Android, consult the following resources. 
+
+Samples 
+
+Android testing samples 
+
+Now In Android demo app , which makes use of the Android
+testing libraries. 
+
+Codelabs 
+
+Android Testing Codelab 
+
+Media 
+
+Content and code samples on this page are subject to the licenses described in the Content License . Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates. 
+
+Last updated 2025-02-10 UTC. 
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2025-02-10 UTC."],[],[]] 
+X Follow @AndroidDev on X 
+
+YouTube Check out Android Developers on YouTube 
+
+LinkedIn Connect with the Android Developers community on LinkedIn 
+
+
+More Android 
+
+Android 
+
+Android for Enterprise 
+
+Security 
+
+Source 
+
+News 
+
+Blog 
+
+Podcasts 
+
+
+
+Discover 
+
+Gaming 
+
+Machine Learning 
+
+Health & Fitness 
+
+Camera & Media 
+
+Privacy 
+
+5G 
+
+
+
+Android Devices 
+
+Large screens 
+
+Wear OS 
+
+ChromeOS devices 
+
+Android for cars 
+
+Android TV 
+
+
+
+Releases 
+
+Android 15 
+
+Android 14 
+
+Android 13 
+
+Android 12 
+
+Android 11 
+
+Android 10 
+
+Pie 
+
+
+
+Documentation and Downloads 
+
+Android Studio guide 
+
+Developers guides 
+
+API reference 
+
+Download Studio 
+
+Android NDK 
+
+
+
+Support 
+
+Report platform bug 
+
+Report documentation bug 
+
+Google Play support 
+
+Join research studies 
+
+
+Android 
+
+Chrome 
+
+Firebase 
+
+Google Cloud Platform 
+
+All products 
+
+Privacy 
+
+License 
+
+Brand guidelines 
+
+Manage cookies 
+
+Get news and tips by email Subscribe 
+
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 

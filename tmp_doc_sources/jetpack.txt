@@ -1,0 +1,811 @@
+Android Jetpack Dev Resources - Android Developers Skip to main content 
+
+Essentials 
+Build AI experiences 
+
+Build AI-powered Android apps with Gemini APIs and more. 
+
+Get started 
+
+Get started 
+
+Start by creating your first app. Go deeper with our training courses or explore app development on your own. 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Build apps that give your users seamless experiences from phones to tablets, watches, headsets, and more. 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Learn to build for your use case by following Google's prescriptive and opinionated guidance. 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Stay in touch with the latest releases throughout the year, join our preview programs, and give us your feedback. 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+Design & Plan 
+Excellent Experiences 
+
+Build the best experiences for your best users. 
+
+Learn more 
+
+UI Design 
+
+Design a beautiful user interface using Android best practices. 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Design robust, testable, and maintainable app logic and services. 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Plan for app quality and align with Play store guidelines. 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Safeguard users against threats and ensure a secure Android experience. 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+Develop 
+Gemini in Android Studio 
+
+Your AI development companion for Android development. 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Get the samples and docs for the features you need. 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Use the IDE to write and build your app, or create your own pipeline. 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Write code for form factors. Connect devices and share data. 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+Google Play 
+Play Console 
+
+Publish your app or game and grow your business on Google Play. 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Learn how to engage users, monitize, and secure your app. 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Develop and deliver games. Get tools, downloads, and samples. 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Tools for publishing, promoting, and managing your app. 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+Community / 
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 
+Android Studio Sign in 
+Get started 
+
+Jetpack 
+Overview Guides Samples Libraries 
+
+
+Essentials 
+More 
+
+Overview 
+
+Guides 
+
+Samples 
+
+Libraries 
+
+
+Design & Plan 
+More 
+
+
+Develop 
+More 
+
+
+Google Play 
+More 
+
+
+Community 
+
+Android Studio 
+
+Build AI experiences 
+
+Get started 
+
+Get started 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+
+Excellent Experiences 
+
+Learn more 
+
+UI Design 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+
+Gemini in Android Studio 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+Play Console 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+
+Android Developers 
+
+Get started 
+
+Jetpack 
+Stay organized with collections Save and categorize content based on your preferences. 
+Android Jetpack 
+Jetpack is a suite of libraries to help you follow best practices, reduce boilerplate code, and write code that works consistently across Android versions, devices, and form factors so you can focus on the code you care about. Get started using Jetpack Watch video Jetpack Compose 
+Develop UI with Compose 
+A modern toolkit for building native UI that enables you to simplify and accelerate UI development on Android. Get started 
+Why use Android Jetpack? 
+
+Follow best practices 
+Built around modern design practices, Android Jetpack Libraries enable fewer crashes and less memory leaks with backwards-compatibility baked in. Review case study 
+Eliminate boilerplate code 
+Android Jetpack handles tedious work like managing background tasks, navigation, and activity lifecycle, so you can focus on making your app great. Review case study 
+Reduce fragmentation 
+Reduce complexity with libraries that work consistently across Android versions and devices. Read testimonials 
+Build for any display size 
+Jetpack libraries like androidx.compose.material3.adaptive.layout simplify development of adaptive layouts optimized for all display sizes. Read documentation 
+Learn to use Jetpack 
+
+Fundamentals Training 
+Learn the essential Jetpack libraries in the Android Basics with Compose course and reduce boilerplate in your app Start course open_in_new 
+Hands-on Tutorial 
+Get hands-on with three Jetpack libraries that simplify your data layer: LiveData, ViewModel and Room Start tutorial open_in_new 
+Now in Android sample app 
+Explore how modern Android architecture is implemented in a real world app View the code open_in_new 
+Jetpack libraries Explore all libraries 
+
+* Popular and often-used libraries are listed first 
+activity * Access composable APIs built on top of Activity. Material Design 3 Adaptive components Build adaptive UIs with Material Design 3 components. appcompat * Allows access to new APIs on older API versions of the platform (many using Material Design). appsearch * Build custom in-app search capabilities for your users. camera * Build mobile camera apps. compose * Define your UI programmatically with composable functions that describe its shape and data dependencies. databinding * Bind UI components in your layouts to data sources in your app using a declarative format. fragment * Segment your app into multiple, independent screens that are hosted within an Activity. hilt * Extend the functionality of Dagger Hilt to enable dependency injection of certain classes from the androidx libraries. lifecycle * Build lifecycle-aware components that can adjust behavior based on the current lifecycle state of an activity or fragment. Material Design Components * Modular and customizable Material Design UI components for Android. navigation * Build and structure your in-app UI, handle deep links, and navigate between screens. paging * Load data in pages, and present it in a RecyclerView. room * Create, store, and manage persistent data backed by a SQLite database. test * Testing in Android. work * Schedule and execute deferrable, constraint-based background tasks. ads Get an advertising ID with or without Play Services. annotation Expose metadata that helps tools and other developers understand your app's code. appfunctions TODO arch.core Helper for other arch dependencies, including JUnit test rules that can be used with LiveData. asynclayoutinflater Inflate layouts asynchronously to avoid jank in the UI. autofill Improve autofill accuracy via extending hints. benchmark Accurately measure your code's performance within Android Studio. biometric Authenticate with biometrics or device credentials, and perform cryptographic operations. bluetooth Use the Android platform's Bluetooth features with backward-compatible APIs. browser Display webpages in the user's default browser. camera.featurecombinationquery Query camera capabilities. camera.media3 TODO camera.viewfinder Standalone Composable and View based Viewfinder for Camera" car-app Build templated apps for Android Auto and Android Automotive OS. cardview Implement the Material Design card pattern with round corners and drop shadows. collection Reduce the memory impact of existing and new collections that are small. compose.animation Build animations in their Jetpack Compose applications to enrich the user experience. compose.compiler Transform @Composable functions and enable optimizations with a Kotlin compiler plugin. compose.foundation Write Jetpack Compose applications with ready to use building blocks and extend foundation to build your own design system pieces. compose.material Build Jetpack Compose UIs with ready to use Material Design Components. This is the higher level entry point of Compose, designed to provide components that match those described at www.material.io. compose.material3 Build Jetpack Compose UIs with Material Design 3 Components, the next evolution of Material Design. Material 3 includes updated theming and components and Material You personalization features like dynamic color, and is designed to be cohesive with the new Android 12 visual style and system UI. compose.material3.adaptive Use the Material 3 adaptive library to create adaptive UIs
+that will adapt themselves automatically according to the current window
+configurations like window size classes or device postures. The library provides
+both default scaffold implementations and necessary building block composables
+to create your own custom experiences. compose.remote Remote Compose is a framework to create UI for remote surfaces compose.runtime Fundamental building blocks of Compose's programming model and state management, and core runtime for the Compose Compiler Plugin to target. compose.ui Fundamental components of compose UI needed to interact with the device, including layout, drawing, and input. concurrent Move tasks off the main thread with coroutines and take advantage of ListenableFuture. constraintlayout Position and size widgets in a flexible way with relative positioning. contentpager Load and page across ContentProvider data in a background thread. coordinatorlayout Position top-level application widgets, such as AppBarLayout and FloatingActionButton. core Target the latest platform features and APIs while also supporting older devices. core.uwb Implement UWB (ultra-wideband) on supported devices. credentials This library provides unified access to a user's credentials. This can include passwords, passkeys and federated credentials. This library should be used to provide seamless and secure sign-in experiences. credentials.providerevents This library provides a set of APIs for credential providers to participate in provider events, such as credential transfer and signal credential changes. credentials.registry To solve for these, we are adding a new registry mechanism that allows an app to provide digital credentials in a privacy-preserving way. At a high level, the provider app will be pre-registering all their candidate digital credentials with the Credential Manager; When Credential Manager receives an app request for a specific digital credential, it will run the credential matching and user selector UI in a sandbox. cursoradapter Expose Cursor data to a ListView widget. customview Implement custom views. datastore Store data asynchronously, consistently, and transactionally, overcoming some of the drawbacks of SharedPreferences documentfile View a file document. draganddrop Accept drag-and-drop data from another app or within an app, and show a consistent drop target affordance. drawerlayout Implement a Material Design drawer widget. dynamicanimation Create smooth animations with a physics-based animation API. emoji Display emoji in current and older devices. emoji2 Display emoji in current and older devices. enterprise Create enterprise-ready applications. exifinterface Read and write image file EXIF tags. games Use the Android Game SDK natively in your app to perform complex games tasks, like Frame Pacing. glance Build layouts for remote surfaces using a Jetpack Compose-style API. graphics Leverage graphics facilities across multiple Android platform releases gridlayout Implement a grid layout. health Create performant health applications in a platform agnostic way. health.connect Allows developers to read or write user's health and fitness records. heifwriter Encode an image or image collection in HEIF format using the available codecs on the Android device. ink Inspire best-in-class pen apps. Lower the developer barrier to entry for high performance, beautiful inking experiences. input Reduce the latency of input interactions by predicting future MotionEvents interpolator Use animation interpolators on older platforms. javascriptengine Enable your Android app to evaluate JavaScript. jetifier A standalone tool that migrates a library's dependencies on the deprecated support library to equivalent AndroidX dependencies. leanback Use Compose for TV instead of this artifact. legacy This artifact and its classes are deprecated. Starting with Android 8, background check restrictions make this class no longer useful. lint Lint checks to verify usage of Gradle APIs loader Load data for your UI that survives configuration changes. localbroadcastmanager This artifact and its classes are deprecated. Use LiveData or reactive streams instead. media Share media contents and controls with other apps. Superseded by media3. media3 * Support libraries for media use cases. mediarouter Enable media display and playback on remote receiver devices using a common user interface. multidex Deploy applications with multiple dex files on pre-Android 5 devices. metrics Track and report various runtime metrics for your application navigation3 Navigation 3 is a new navigation library designed to work with Compose. navigationevent The Navigation Event library provides a KMP-first API for handling system back as well as [Predictive Back](/guide/navigation/custom-back/predictive-back-gesture). palette Extract representative color palettes from images. pdf A library to add pdf viewing capabilities inside apps. percentlayout This artifact and its classes are deprecated. Use ConstraintLayout and associated layouts instead. performance Provides source annotations for performance optimizations. photopicker This library provides an integration for Compose and Android
+Views for the embedded photo picker. preference Build interactive settings screens without needing to interact with device storage or manage the UI. print Print photos, docs, and other graphics and images from your app. privacysandbox.activity TODO privacysandbox.ads This library enables integration with Privacy Preserving APIs, which are part of Privacy Sandbox on Android. privacysandbox.plugins Android Privacy Sandbox Sdk Library Gradle Plugin privacysandbox.sdkruntime This library provides components for SdkRuntime aware consumers privacysandbox.tools A library to utilize the Privacy Sandbox functionality in Android privacysandbox.ui TODO profileinstaller Enables libraries to prepopulate ahead of time compilation traces to be read by ART. recommendation Promote content to the Android TV Launcher home screen. recyclerview Display large sets of data in your UI while minimizing memory usage. remotecallback Create a wrapper that makes it easier for developers to provide a PendingIntent. resourceinspection Surface the attributes of custom views in Android Studio’s Live Layout Inspector. savedstate Write pluggable components that save the UI state when a process dies, and restore it when the process restarts. Warning: The `security-crypto` and `security-crypto-ktx` libraries have
+  been deprecated and no further versions will be shipped. See the
+  release notes and the
+  [deprecation documentation](/privacy-and-security/cryptography#security-crypto-jetpack-deprecated)
+  for details. security Safely manage keys and encrypt files and sharedpreferences. sharetarget Provide backwards compatibility for using shortcuts as direct share targets. slice Display templated UI elements outside your app. slidingpanelayout Implement a sliding pane UI pattern. startup Implement a straightforward, performant way to initialize components at app startup. sqlite Work with local SQLite databases. If possible, use Room instead. swiperefreshlayout Implement the swipe-to-refresh UI pattern. test.uiautomator Framework for cross app functional UI testing textclassifier Identifies conversations, links, selections, and other similar constructs in text. tracing Write trace events to the system trace buffer. transition Animate motion in the UI with starting and ending layouts. tv Provides developers with Compose and Material design functionalities in order to write applications for TV tvprovider Provide Android TV channels. text TODO xr.arcore Bring digital content into the real world with perception capabilities. xr.compose Declaratively build spatial UI layouts that take advantage of Android XR’s spatial capabilities. xr.compose.material3 Build with Material components and layouts that adapt for XR xr.glimmer Design language and UI toolkit for building augmented Android XR experiences xr.projected Build experiences that leverage the unique capabilities of connected XR devices. xr.runtime Start your custom AR or 3D session with our native runtime. xr.scenecore Build and manipulate the Android XR scene graph with 3D content. vectordrawable Render vector graphics. versionedparcelable Provides a stable and compact binary serialization format that can be passed across processes or persisted safely. viewpager Display Views or Fragments in a swipeable format. If possible, use viewpager2 instead. viewpager2 Display Views or Fragments in a swipeable format. wear Create applications for Wear OS by Google smartwatches. wear.compose Write Jetpack Compose applications for Wear OS devices by
+providing functionality to support different device sizes and
+navigation gestures. wear.protolayout This library allows defining a set of UI layouts and non-UI expressions to be rendered/evaluated on remote surfaces. wear.tiles Create applications for Wear OS by Google smartwatches. wear.watchface Create applications for Wear OS by Google smartwatches. wear.watchfacepush Watch Face Push allows a Wear OS app to install a watch face on a watch programmatically. webgpu A modern GPU API for graphics and compute from Kotlin. webkit Work with modern WebView APIs on Android 5 and above. window Helps support different device form factors such as foldable devices. window.extensions.core The Core APIs for Window Manager Library Extensions 
+News and videos 
+
+Get involved with the Android Jetpack community 
+
+Stack Overflow 
+Ask a question on Stack Overflow 
+Issue tracker 
+Report an issue 
+Android Developers Blog 
+Read about Android Jetpack [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],[],[],[]] 
+X Follow @AndroidDev on X 
+
+YouTube Check out Android Developers on YouTube 
+
+LinkedIn Connect with the Android Developers community on LinkedIn 
+
+
+More Android 
+
+Android 
+
+Android for Enterprise 
+
+Security 
+
+Source 
+
+News 
+
+Blog 
+
+Podcasts 
+
+
+
+Discover 
+
+Gaming 
+
+Machine Learning 
+
+Health & Fitness 
+
+Camera & Media 
+
+Privacy 
+
+5G 
+
+
+
+Android Devices 
+
+Large screens 
+
+Wear OS 
+
+ChromeOS devices 
+
+Android for cars 
+
+Android TV 
+
+
+
+Releases 
+
+Android 15 
+
+Android 14 
+
+Android 13 
+
+Android 12 
+
+Android 11 
+
+Android 10 
+
+Pie 
+
+
+
+Documentation and Downloads 
+
+Android Studio guide 
+
+Developers guides 
+
+API reference 
+
+Download Studio 
+
+Android NDK 
+
+
+
+Support 
+
+Report platform bug 
+
+Report documentation bug 
+
+Google Play support 
+
+Join research studies 
+
+
+Android 
+
+Chrome 
+
+Firebase 
+
+Google Cloud Platform 
+
+All products 
+
+Privacy 
+
+License 
+
+Brand guidelines 
+
+Manage cookies 
+
+Get news and tips by email Subscribe 
+
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 

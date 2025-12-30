@@ -1,0 +1,10 @@
+# Default owners for code and docs
+* @Vallabha-Praneeth
+
+# Platform-specific (update as team grows)
+/app/ @Vallabha-Praneeth
+/components/ @Vallabha-Praneeth
+/hooks/ @Vallabha-Praneeth
+/lib/ @Vallabha-Praneeth
+/scripts/ @Vallabha-Praneeth
+/obsidian-vault/ @Vallabha-Praneeth

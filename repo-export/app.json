@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Gold.Arch Construction & Architecture",
+    "slug": "goldarch-construction-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/goldarch-icon.png",
+    "scheme": "goldarchapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/goldarch-icon.png"
+    },
+    "android": {
+      "package": "com.goldarch.suppliers",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/images/goldarch-android-foreground.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/goldarch-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/goldarch-splash.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you upload supplier logos."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b92f7346-448c-422c-8aa5-f4c0df11eeda"
+      }
+    }
+  }
+}

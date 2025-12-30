@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Expo doctor
+        run: npx expo-doctor
+
+      - name: Smoke script (placeholder)
+        run: echo "Add smoke tests here (suppliers/projects/deals flows)"
+        # Replace with real smoke tests when available
+
+      - name: Lint (placeholder)
+        run: npm run lint --if-present

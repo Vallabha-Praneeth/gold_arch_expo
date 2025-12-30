@@ -1,0 +1,718 @@
+[
+  {
+    "id": "door_and_wall_panels-3c79460e",
+    "name": "Guangzhou Weiya Fireproof Door Co., Ltd.",
+    "website": "https://wyfiredoor.en.made-in-china.com/",
+    "domain": "wyfiredoor.en.made-in-china.com",
+    "file": "guangzhou-weiya-fireproof-door-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://wyfiredoor.en.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-5f162dd5",
+    "name": "Guangzhou G&T Industrial Co., Ltd.",
+    "website": "https://gtindustrial.en.made-in-china.com/\n\nhttps://www.homewallpanels.com/",
+    "domain": "gtindustrial.en.made-in-china.com",
+    "file": "guangzhou-gandt-industrial-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://gtindustrial.en.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-bcf1b87f",
+    "name": "Guangzhou Shuotian Industrial Door Co., Ltd.",
+    "website": "https://shuotian-door.en.made-in-china.com/",
+    "domain": "shuotian-door.en.made-in-china.com",
+    "file": "guangzhou-shuotian-industrial-door-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://shuotian-door.en.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-cb3aa1a9",
+    "name": "Guangzhou Wintong Aluminium Products Co., Ltd.",
+    "website": "https://gzwintong.en.made-in-china.com/",
+    "domain": "gzwintong.en.made-in-china.com",
+    "file": "guangzhou-wintong-aluminium-products-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://gzwintong.en.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-eefe9c97",
+    "name": "Guangzhou MyWow Decor Co., Ltd.",
+    "website": "https://mywall.en.alibaba.com/",
+    "domain": "mywall.en.alibaba.com",
+    "file": "guangzhou-mywow-decor-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://mywall.en.alibaba.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-a08913e4",
+    "name": "Guangzhou Goodsense Decorative Building Materials Co., Ltd.",
+    "website": "https://guangzhou.made-in-china.com/",
+    "domain": "guangzhou.made-in-china.com",
+    "file": "guangzhou-goodsense-decorative-building-materials-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://guangzhou.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-fc0a78f8",
+    "name": "Guangzhou TITAN / Titan (WPC)",
+    "website": "https://www.gztitan.com/Product.aspx?typeid=19",
+    "domain": "gztitan.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "door_and_wall_panels-642aa155",
+    "name": "Guangdong Golden Tortoise Door Manufacturer Co., Ltd. (GT Steel)",
+    "website": "https://www.gtsteeldoor.com/",
+    "domain": "gtsteeldoor.com",
+    "file": "guangdong-golden-tortoise-door-manufacturer-co-ltd-gt-steel.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.gtsteeldoor.com/wp-content/uploads/2024/02/cropped-logo1-32x32.jpg"
+  },
+  {
+    "id": "door_and_wall_panels-80a434f2",
+    "name": "Guangzhou ALUFRONT Aluminium Co., Ltd.",
+    "website": "https://sub1shop200911101091282429.goldsupplier.com/",
+    "domain": "sub1shop200911101091282429.goldsupplier.com",
+    "file": "guangzhou-alufront-aluminium-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://sub1shop200911101091282429.goldsupplier.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-86b782a9",
+    "name": "Guangzhou Nanyue Fire Door Co., Ltd.",
+    "website": "https://www.made-in-china.com/showroom/ef9e53b9179c562f/",
+    "domain": "made-in-china.com",
+    "file": "guangzhou-nanyue-fire-door-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "personal_preference-29bed25f",
+    "name": "Foshan Mandis Furniture Co., Ltd",
+    "website": "mandis-furniture.en.made-in-china.com",
+    "domain": "mandis-furniture.en.made-in-china.com",
+    "file": "foshan-mandis-furniture-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://mandis-furniture.en.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "personal_preference-e1d057e8",
+    "name": "Alan-YeNu Window & Door",
+    "website": null,
+    "status": "missing-website"
+  },
+  {
+    "id": "door_and_wall_panels-1ffb9064",
+    "name": "Guangzhou Vinco Window & Door Materials Co., Ltd.",
+    "website": "https://www.vincowindow.com/custom-front-doors/",
+    "domain": "vincowindow.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "personal_preference-76511b0a",
+    "name": "Foshan Kaicheng Lighting Co., Ltd.",
+    "website": "www.kcdlight.com",
+    "domain": "kcdlight.com",
+    "file": "foshan-kaicheng-lighting-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.kcdlight.com/favicon.ico"
+  },
+  {
+    "id": "door_and_wall_panels-c1a4ab7a",
+    "name": "Guangzhou Zhongtai Doors & Windows Co., Ltd.",
+    "website": "https://www.zhtulfiredoor.com/about-us",
+    "domain": "zhtulfiredoor.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 403",
+    "source": null
+  },
+  {
+    "id": "personal_preference-5a4d9fca",
+    "name": "Foshan Wanjia Window And Door Co., Ltd.",
+    "website": "https://wanjiadw.com",
+    "domain": "wanjiadw.com",
+    "file": "foshan-wanjia-window-and-door-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://wanjiadw.com/"
+  },
+  {
+    "id": "personal_preference-9e12f042",
+    "name": "Foshan City Goodnight Home Furnishings Industry Co., Ltd.",
+    "website": "https://www.goodnight1986.com/",
+    "domain": "goodnight1986.com",
+    "file": "foshan-city-goodnight-home-furnishings-industry-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://goodnight1986.com/"
+  },
+  {
+    "id": "personal_preference-9580c52e",
+    "name": "Shenyang Comboard Technology Co., Ltd.",
+    "website": "www.gaintsmade.comeboard.com",
+    "domain": "gaintsmade.comeboard.com",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND gaintsmade.comeboard.com",
+    "source": null
+  },
+  {
+    "id": "personal_preference-fddb30b6",
+    "name": "Guangdong Oppein Home Group Inc.",
+    "website": "https://www.oppeinhome.com/",
+    "domain": "oppeinhome.com",
+    "file": "guangdong-oppein-home-group-inc.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://oppeinhome.com/favicon.ico"
+  },
+  {
+    "id": "personal_preference-caad9c9a",
+    "name": "Oppein Home Group Inc.",
+    "website": "http://www.oppeinhome.com",
+    "domain": "oppeinhome.com",
+    "file": "oppein-home-group-inc.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://oppeinhome.com/favicon.ico"
+  },
+  {
+    "id": "personal_preference-1b69c0f7",
+    "name": "Zhejiang Aodi Intelligent Sanitaryware Co., Ltd.",
+    "website": "www.aodisw.com",
+    "domain": "aodisw.com",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND aodisw.com",
+    "source": null
+  },
+  {
+    "id": "personal_preference-055a5911",
+    "name": "George Group (Jingcheng Building Materials)",
+    "website": "https://georgelight.com/",
+    "domain": "georgelight.com",
+    "file": "george-group-jingcheng-building-materials.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://georgelight.com/wp-content/uploads/2022/07/george-icon-100x100.png"
+  },
+  {
+    "id": "personal_preference-903bae4e",
+    "name": "Liyang Xinyuan Curtain Products Co., Ltd.",
+    "website": "www.xycurtain.com",
+    "domain": "xycurtain.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 403",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-4d625f85",
+    "name": "T-OCEAN LOGISTICS GROUP / SHENZHEN T-OCEAN LOGISTICS CO. LTD",
+    "website": "www.t-ocean.com",
+    "domain": "t-ocean.com",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND t-ocean.com",
+    "source": null
+  },
+  {
+    "id": "personal_preference-16ae50cc",
+    "name": "Shandong Xingang Group Co., Ltd. (Woodfull Brand)",
+    "website": "www.xingang-wood.com \nen.cnxingang.cn",
+    "domain": "xingang-wood.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 403",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-03085b37",
+    "name": "Royo Limited",
+    "website": "https://royal-shower.com/",
+    "domain": "royal-shower.com",
+    "file": "royo-limited.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://royal-shower.com/wp-content/uploads/2023/12/cropped-ROYO-32x32.png"
+  },
+  {
+    "id": "canton_fair_companies-a10a5355",
+    "name": "MarcoPolo Holdings Co., Ltd.",
+    "website": "https://www.marcopolo.com.cn",
+    "domain": "marcopolo.com.cn",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND marcopolo.com.cn",
+    "source": null
+  },
+  {
+    "id": "personal_preference-58c763af",
+    "name": "Benson Cabinetry (Foshan) Co.,Ltd",
+    "website": "http://bensoncabinetry.com/",
+    "domain": "bensoncabinetry.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-626fa529",
+    "name": "Jiangsu Fashion Composite S&T Co., Ltd (HUASMC)",
+    "website": "www.huasmc.com",
+    "domain": "huasmc.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-dd072d9c",
+    "name": "CGGrass",
+    "website": "https://www.ccgrass.com",
+    "domain": "ccgrass.com",
+    "file": "cggrass.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://ccgrass.com/favicon.ico"
+  },
+  {
+    "id": "canton_fair_companies-94fb97da",
+    "name": "Wonder Porcelain",
+    "website": "wonderporcelain.com",
+    "domain": "wonderporcelain.com",
+    "file": "wonder-porcelain.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://wonderporcelain.com/wp-content/uploads/2023/06/cropped-WONDER-PORCELAIN-LOGO-VT-unlocked-FULL-FINAL-1-1-32x32.png"
+  },
+  {
+    "id": "canton_fair_companies-4818b540",
+    "name": "Beijing Topli Decorative Materials Co., Ltd.",
+    "website": "http://en.topli.com.cn/Home.aspx",
+    "domain": "en.topli.com.cn",
+    "file": "beijing-topli-decorative-materials-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "http://en.topli.com.cn/favicon.ico"
+  },
+  {
+    "id": "canton_fair_companies-d07ba6fc",
+    "name": "HANGZHOU SASUN IMP AND EXP CO.,LTD.",
+    "website": "http://www.hzsasun.com",
+    "domain": "hzsasun.com",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND hzsasun.com",
+    "source": null
+  },
+  {
+    "id": "personal_preference-b1f55855",
+    "name": "Foshan Tianli Jianlong Co., Ltd. (TALENT® Aluminum Ceiling)",
+    "website": "www.tljl.com",
+    "domain": "tljl.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-d7e21a09",
+    "name": "Foris Hortus",
+    "website": "https://www.forishortus.com",
+    "domain": "forishortus.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-21755930",
+    "name": "Antas Construction Sealants (Guangzhou Jointas Chemical Co., Ltd.)",
+    "website": "https://www.jointas-chemical.com",
+    "domain": "jointas-chemical.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-1e7da995",
+    "name": "SOGAL (Sogal Guangzhou Industry & Design Co., Ltd)",
+    "website": "https://global.suofeiya.com/",
+    "domain": "global.suofeiya.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "maindoors-9363b709",
+    "name": "Foshan Zekin Windows And Doors Co., Ltd.",
+    "website": "https://zekindoorwin.com/",
+    "domain": "zekindoorwin.com",
+    "file": "foshan-zekin-windows-and-doors-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.zekindoorwin.com/wp-content/uploads/2025/03/cropped-%E6%AD%A3%E9%87%91LOGO-%E9%80%8F%E6%98%8E%E5%9B%BE-32x32.png"
+  },
+  {
+    "id": "canton_fair_companies-1170e381",
+    "name": "NANJING PRETTIE PLASICS CO., LTD (PRETTIE GRASS)",
+    "website": "http://www.prettiegrass.com",
+    "domain": "prettiegrass.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-690799a8",
+    "name": "Sally Technology co., LTD",
+    "website": "https://www.sallypods.com",
+    "domain": "sallypods.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 403",
+    "source": null
+  },
+  {
+    "id": "maindoors-8ee86037",
+    "name": "Foshan City Jbd Home Buliding Material Co., Ltd.",
+    "website": "http://www.jbdhome.com",
+    "domain": "jbdhome.com",
+    "file": "foshan-city-jbd-home-buliding-material-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.jbdhome.com/favicon.ico"
+  },
+  {
+    "id": "maindoors-f83d493d",
+    "name": "Guangdong Daji Doors Industry Co., Ltd.",
+    "website": "http://www.firedoor.cn/",
+    "domain": "firedoor.cn",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND firedoor.cn",
+    "source": null
+  },
+  {
+    "id": "canton_fair_companies-5761664d",
+    "name": "Sayruo",
+    "website": "https://www.sinonwpc.com",
+    "domain": "sinonwpc.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "maindoors-139ccd80",
+    "name": "Foshan Cosy House Building Materials Co., Ltd",
+    "website": "https://www.cosyhousebuilding.com/",
+    "domain": "cosyhousebuilding.com",
+    "file": "foshan-cosy-house-building-materials-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.cosyhousebuilding.com/favicon.ico"
+  },
+  {
+    "id": "maindoors-e66792de",
+    "name": "Foshan Nanhai Prettywood Co., Ltd.",
+    "website": "http://prettydoors.com",
+    "domain": "prettydoors.com",
+    "file": "foshan-nanhai-prettywood-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "http://prettydoors.com/favicon.ico"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-ce2ef042",
+    "name": "PA Home (Guangdong Baishan Furniture Co., Ltd.)",
+    "website": "https://pakitchen.com/",
+    "domain": "pakitchen.com",
+    "file": "pa-home-guangdong-baishan-furniture-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.pakitchen.com/wp-content/uploads/2023/10/PA-Logo-100x100.webp"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-6374d67a",
+    "name": "AIS SMARTI LLC",
+    "website": "https://www.aiskitchen.com",
+    "domain": "aiskitchen.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-8ac92a28",
+    "name": "Oppein Home Group Inc.",
+    "website": "http://www.oppeinhome.com",
+    "domain": "oppeinhome.com",
+    "file": "oppein-home-group-inc.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://oppeinhome.com/favicon.ico"
+  },
+  {
+    "id": "maindoors-6a5e5338",
+    "name": "Foshan Wanjia Window And Door Co., Ltd",
+    "website": "https://wanjiawindows.com",
+    "domain": "wanjiawindows.com",
+    "file": null,
+    "status": "failed",
+    "reason": "empty",
+    "source": null
+  },
+  {
+    "id": "maindoors-fceeb5f4",
+    "name": "Foshan Hifun Home Building Materials Co., Ltd",
+    "website": "https://djypdoors.en.alibaba.com/",
+    "domain": "djypdoors.en.alibaba.com",
+    "file": "foshan-hifun-home-building-materials-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://djypdoors.en.alibaba.com/favicon.png"
+  },
+  {
+    "id": "maindoors-0006fe8d",
+    "name": "Foshan Wish Housing Material Co., Ltd",
+    "website": "http://wishhousing.en.alibaba.com",
+    "domain": "wishhousing.en.alibaba.com",
+    "file": "foshan-wish-housing-material-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://wishhousing.en.alibaba.com/favicon.png"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-71a1e66e",
+    "name": "ZBOM",
+    "website": "www.zbomhome.com",
+    "domain": "zbomhome.com",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND zbomhome.com",
+    "source": null
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-bc947e03",
+    "name": "Guangzhou Snimay Home Collection Co., Ltd.",
+    "website": "https://www.snimayhome.com",
+    "domain": "snimayhome.com",
+    "file": "guangzhou-snimay-home-collection-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.snimayhome.com/favicon.ico"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-e7714ca0",
+    "name": "Guangdong Planet Cabinetry Co., Ltd.",
+    "website": "http://www.cnplanetcabinetry.com",
+    "domain": "cnplanetcabinetry.com",
+    "file": "guangdong-planet-cabinetry-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.cnplanetcabinetry.com/favicon.ico"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-f4c8eb24",
+    "name": "Goldenhome Living Co., Ltd",
+    "website": "https://goldenhomecabinets.com/",
+    "domain": "goldenhomecabinets.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-36325a5e",
+    "name": "Guangzhou Holike Creative Home Co., Ltd.",
+    "website": "https://www.holike.com/",
+    "domain": "holike.com",
+    "file": null,
+    "status": "failed",
+    "reason": "getaddrinfo ENOTFOUND holike.com",
+    "source": null
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-670cb7df",
+    "name": "Suofeiya Home Collection Co., Ltd",
+    "website": "https://global.suofeiya.com/",
+    "domain": "global.suofeiya.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "maindoors-dcbc1af5",
+    "name": "Foshan Habibi Building Material Technology Co., Ltd.",
+    "website": "http://habibiwood.en.alibaba.com",
+    "domain": "habibiwood.en.alibaba.com",
+    "file": "foshan-habibi-building-material-technology-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://habibiwood.en.alibaba.com/favicon.png"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-4f1d335d",
+    "name": "Alland Building Materials",
+    "website": "https://allandgroup.en.made-in-china.com/",
+    "domain": "allandgroup.en.made-in-china.com",
+    "file": "alland-building-materials.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://allandgroup.en.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-df856843",
+    "name": "Tianjin Minglin Furniture",
+    "website": "https://www.mlhomefurniture.com/",
+    "domain": "mlhomefurniture.com",
+    "file": "tianjin-minglin-furniture.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.mlhomefurniture.com/favicon.ico"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-80f7410b",
+    "name": "Hozota Furniture Co., Ltd. (Foshan Hozota Furniture Co., Limited)",
+    "website": "https://www.hozotafurniture.com/",
+    "domain": "hozotafurniture.com",
+    "file": "hozota-furniture-co-ltd-foshan-hozota-furniture-co-limited.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.hozotafurniture.com/wp-content/uploads/2023/02/cropped-favicon-512x512-1-32x32.png"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-86df15a3",
+    "name": "George Group (Jingcheng Building Materials)",
+    "website": "https://georgelight.com/",
+    "domain": "georgelight.com",
+    "file": "george-group-jingcheng-building-materials.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://georgelight.com/wp-content/uploads/2022/07/george-icon-100x100.png"
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-0c7f428c",
+    "name": "Foshan Hanse Industrial Co., Ltd",
+    "website": "https://www.hansecabinet.com/",
+    "domain": "hansecabinet.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-6696802f",
+    "name": "Borcci (Ningbo Baichu Integrated Kitchen Co., Ltd.)",
+    "website": "https://www.borcci.com/",
+    "domain": "borcci.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "led_lighting-8f7b9c97",
+    "name": "Shenzhen FitLED Lighting Co., Ltd",
+    "website": "https://fitledchina.en.made-in-china.com/",
+    "domain": "fitledchina.en.made-in-china.com",
+    "file": "shenzhen-fitled-lighting-co-ltd.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://fitledchina.en.made-in-china.com/favicon.ico"
+  },
+  {
+    "id": "led_lighting-c5be3b71",
+    "name": "Dongguan Light Shines Electric Lighting Co., Ltd.",
+    "website": "http://www.gampul.com/",
+    "domain": "gampul.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "led_lighting-3c4a1b0a",
+    "name": "Topjet Optoelectronic Co., Ltd.",
+    "website": "https://www.topjet-led.com/",
+    "domain": "topjet-led.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 403",
+    "source": null
+  },
+  {
+    "id": "kitchen_wardrobe_cabinets-e45bcc92",
+    "name": "Oke Furniture (Dongguan Oke Furniture Co., LTD.)",
+    "website": "https://www.okefurnituredg.com/",
+    "domain": "okefurnituredg.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 403",
+    "source": null
+  },
+  {
+    "id": "led_lighting-af220bf2",
+    "name": "Yuyao Chuanghui Electronic Technology Co., Ltd.",
+    "website": "https://www.abrightlighting.com/",
+    "domain": "abrightlighting.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "led_lighting-1527b5dd",
+    "name": "Zhongshan Aier Lighting Technology Co., Ltd.",
+    "website": "http://www.aier-led.com",
+    "domain": "aier-led.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "led_lighting-b611c004",
+    "name": "Shenzhen Bestto Technology Co., Ltd",
+    "website": "http://www.bestto-led.com",
+    "domain": "bestto-led.com",
+    "file": null,
+    "status": "failed",
+    "reason": "status 404",
+    "source": null
+  },
+  {
+    "id": "led_lighting-12acd85e",
+    "name": "Shenzhen CE Lighting (SMAlux)",
+    "website": "https://www.smalux.com/",
+    "domain": "smalux.com",
+    "file": "shenzhen-ce-lighting-smalux.png",
+    "status": "downloaded",
+    "reason": null,
+    "source": "https://www.smalux.com/wp-includes/images/w-logo-blue-white-bg.png"
+  }
+]

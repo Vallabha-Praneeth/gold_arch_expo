@@ -1,0 +1,1207 @@
+Android vitals  |  App quality  |  Android Developers Skip to main content 
+
+Essentials 
+Build AI experiences 
+
+Build AI-powered Android apps with Gemini APIs and more. 
+
+Get started 
+
+Get started 
+
+Start by creating your first app. Go deeper with our training courses or explore app development on your own. 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Build apps that give your users seamless experiences from phones to tablets, watches, headsets, and more. 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Learn to build for your use case by following Google's prescriptive and opinionated guidance. 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Stay in touch with the latest releases throughout the year, join our preview programs, and give us your feedback. 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+Design & Plan 
+Excellent Experiences 
+
+Build the best experiences for your best users. 
+
+Learn more 
+
+UI Design 
+
+Design a beautiful user interface using Android best practices. 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Design robust, testable, and maintainable app logic and services. 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Plan for app quality and align with Play store guidelines. 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Safeguard users against threats and ensure a secure Android experience. 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+Develop 
+Gemini in Android Studio 
+
+Your AI development companion for Android development. 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Get the samples and docs for the features you need. 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Use the IDE to write and build your app, or create your own pipeline. 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Write code for form factors. Connect devices and share data. 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+Google Play 
+Play Console 
+
+Publish your app or game and grow your business on Google Play. 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Learn how to engage users, monitize, and secure your app. 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Develop and deliver games. Get tools, downloads, and samples. 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Browse API reference documentation with all the details. 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Tools for publishing, promoting, and managing your app. 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+Community / 
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 
+Android Studio Sign in 
+App quality 
+Overview Core value User experience Technical quality Privacy & Security 
+
+
+Essentials 
+More 
+
+
+Design & Plan 
+More 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Technical quality 
+
+Privacy & Security 
+
+
+Develop 
+More 
+
+
+Google Play 
+More 
+
+
+Community 
+
+Android Studio 
+
+Overview 
+
+Performance 
+
+App performance guide 
+
+Get your App Performance Score 
+
+Inspecting performance 
+About inspecting performance 
+
+Profile types and when each is helpful 
+
+Android Studio Profilers 
+
+Profiling and tracing 
+Choose the right profiling method 
+
+Capture real user data using ProfilingManager 
+Overview 
+
+How to capture a profile 
+App-driven profiling 
+
+Trigger-based profiling 
+
+
+Retrieve and analyze profiling data 
+
+Query ProfilingManager profiles 
+
+Set up a worker for profile uploading 
+
+Bulk trace analysis 
+
+Practical performance debugging example ANR 
+
+Profiling limitations 
+
+Debug commands for local profiling 
+
+
+System tracing 
+Overview 
+
+Capture trace 
+Capture a trace in Android Studio 
+
+Capture a trace on a device 
+
+Capture a trace from the command line 
+
+
+Navigate a report 
+
+Custom events 
+Define custom events 
+
+Custom trace events in native code 
+
+
+
+Inspect GPU rendering 
+
+
+Benchmarking 
+Benchmark your app 
+
+Macrobenchmark 
+Writing a benchmark 
+
+Capture the metrics 
+
+Control your app 
+
+Adding instrumentation arguments 
+
+
+Microbenchmark 
+About Microbenchmark 
+
+Write a benchmark 
+
+Profile a benchmark 
+
+Microbenchmark instrumentation arguments 
+
+Microbenchmark and Hilt 
+
+Building without Gradle 
+
+
+Benchmarking in CI 
+
+
+Measure performance 
+Overview 
+
+Examples 
+
+
+
+Improving performance 
+How to improve performance 
+
+Enable the R8 app optimizer 
+Enable app optimization 
+
+Use R8 in full mode 
+
+Choose libraries wisely 
+
+Adopt optimizations incrementally 
+
+Use keep rules 
+About keep rules 
+
+Add global options 
+
+Add keep rules 
+
+Follow best practices 
+
+Keep rule use cases and examples 
+
+
+Advanced configurations 
+Target a build variant 
+
+Customize which resources to keep 
+
+
+Test the optimization 
+
+Troubleshoot the optimization 
+
+Optimization for library authors 
+
+
+Baseline Profiles 
+About Baseline Profiles 
+
+Create Baseline Profiles 
+
+Create Baseline Profiles for a library 
+
+Configure Baseline Profile generation 
+
+Measure with Macrobenchmark library 
+
+Manually create and measure Baseline Profiles 
+
+Create Startup Profiles 
+
+Confirm Startup Profiles optimization 
+
+Debug Baseline Profiles 
+
+Case study - Android Calendar 
+
+
+App startup 
+Analyze and optimize app startup 
+
+Case study - Gmail Wear OS 
+
+App startup library 
+
+
+Guides 
+Set up your environment for testing 
+
+About background work ⍈ 
+
+Declare a device performance class 
+
+About App Standby Buckets 
+
+About app hibernation 
+
+Verify app behavior on the Android runtime (ART) 
+
+
+Solving common problems 
+App Startup 
+
+ANRs 
+Keep your app responsive 
+
+Diagnose and fix ANRs 
+
+Find the unresponsive thread 
+
+
+Rendering 
+Performance of rendering 
+
+Reducing overdraw 
+
+Performance and view hierarchies 
+
+Analyzing with profile GPU rendering 
+
+Improve layout performance 
+
+
+Memory 
+About memory management 
+
+Memory allocation among processes 
+
+Manage your app's memory 
+
+Processes and threads 
+
+
+Battery and power 
+Optimize for doze and app standby 
+
+Monitor the battery level and charging state 
+
+Monitor connectivity status and connection metering 
+
+Determining and monitor docking state and type 
+
+Profile battery usage with Batterystats and Battery Historian 
+
+Analyze power use with Battery Historian 
+
+Understand power management resource limits 
+
+Test power-related issues 
+
+Background optimizations 
+
+
+Reduce app size 
+
+Hardware acceleration 
+
+Best practices for SQLite performance 
+
+
+Performance best practices 
+
+
+Monitoring performance 
+About monitoring performance 
+
+Android vitals 
+About Android vitals 
+
+ANRs 
+
+Crashes 
+
+Slow Rendering 
+
+Slow Sessions 
+
+Low memory killers (LMKs) 
+
+Excessive Wake Locks 
+
+Stuck Partial Wake Locks 
+
+Excessive Wakeups 
+
+Excessive Background Wi-Fi Scans 
+
+Excessive Background Network Usage 
+
+Excessive Battery Usage 
+
+Permission Denials 
+
+App Startup Time 
+
+JankStats library 
+
+
+
+On Google Play 
+
+Android vitals 
+
+Healthy releases 
+
+Build AI experiences 
+
+Get started 
+
+Get started 
+
+Hello world 
+
+Training courses 
+
+Tutorials 
+
+Compose for teams 
+
+Kotlin for Android 
+
+Monetization with Play ↗️ 
+
+Android Developer Verification 
+
+Extend by device 
+
+Adaptive apps 
+
+Android XR 
+
+Wear OS 
+
+Android for Cars 
+
+Android TV 
+
+ChromeOS 
+
+Build by category 
+
+Games 
+
+Camera & media 
+
+Social & messaging 
+
+Health & fitness 
+
+Productivity 
+
+Enterprise apps 
+
+Get the latest 
+
+Latest updates 
+
+Experimental updates 
+
+Android Studio preview 
+
+Jetpack & Compose libraries 
+
+Wear OS releases 
+
+Privacy Sandbox ↗️ 
+
+Excellent Experiences 
+
+Learn more 
+
+UI Design 
+
+Design for Android 
+
+Mobile 
+
+Adaptive UI 
+
+XR Headsets & XR Glasses 
+
+AI Glasses 
+
+Widgets 
+
+Wear OS 
+
+Android TV 
+
+Android for Cars 
+
+Architecture 
+
+Introduction 
+
+Libraries 
+
+Navigation 
+
+Modularization 
+
+Testing 
+
+Kotlin Multiplatform 
+
+Quality 
+
+Overview 
+
+Core value 
+
+User experience 
+
+Accessibility 
+
+Technical quality 
+
+Excellent Experiences 
+
+Security 
+
+Overview 
+
+Privacy 
+
+Permissions 
+
+Identity 
+
+Fraud prevention 
+
+Gemini in Android Studio 
+
+Learn more 
+
+Get Android Studio 
+
+Core areas 
+
+Samples 
+
+User interfaces 
+
+Background work 
+
+Data and files 
+
+Connectivity 
+
+All core areas ⤵️ 
+
+Tools and workflow 
+
+Write and debug code 
+
+Build projects 
+
+Test your app 
+
+Performance 
+
+Command-line tools 
+
+Gradle plugin API 
+
+Device tech 
+
+Adaptive UI 
+
+Wear OS 
+
+Android XR 
+
+Android Health 
+
+Android for Cars 
+
+Android TV 
+
+All devices ⤵️ 
+
+Libraries 
+
+Android platform 
+
+Jetpack libraries 
+
+Compose libraries 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+Play Console 
+
+Go to Play Console 
+
+Learn more ↗️ 
+
+Fundamentals 
+
+Play Monetization 
+
+Play Integrity 
+
+Play Policies 
+
+Play Programs ↗️ 
+
+Games Dev Center 
+
+Overview 
+
+Play Asset Delivery 
+
+Play Games Services 
+
+Play Games on PC 
+
+All Play guides ⤵️ 
+
+Libraries 
+
+Play Feature Delivery 
+
+Play In-app Updates 
+
+Play In-app Reviews 
+
+Play Install Referrer 
+
+Google Play services ↗️ 
+
+Google Play SDK index ↗️ 
+
+All Play libraries ⤵️ 
+
+Tools & resources 
+
+Android App Bundles 
+
+Brand & marketing 
+
+Play Console APIs ↗️ 
+
+Android Developers 
+
+Design & Plan 
+
+App quality 
+
+Technical quality 
+
+Android vitals Stay organized with collections Save and categorize content based on your preferences. 
+
+
+
+Android vitals helps Google improve the quality of Android apps on Google Play.
+When a user allows it, their Android-powered device tracks app quality metrics
+such as stability, performance, battery use, and permission issues. Google Play
+collects this data, which can be accessed through the Android vitals
+dashboard in the Play Console , and through the Google Play
+Developer Reporting API . 
+
+Developers should monitor Android vitals to improve the user experience,
+especially the core vitals: user-perceived crash rate , user-perceived ANR rate , and excessive partial wake locks . 
+
+Core vitals and bad behaviors 
+
+Your app's core vitals affect your app's visibility on Google Play.
+User-perceived crash rate and user-perceived ANR rate have an overall bad
+behavior threshold and a per-device bad behavior threshold. 
+
+Excessive partial wake locks only has an overall bad behavior threshold and
+excessive battery usage on wear OS has an overall and
+per watch model threshold. 
+
+FAQs 
+
+What are core vitals? 
+
+Core vitals are the most important metrics in Android vitals, and affect the
+visibility of your app on Google Play. The core vitals are user-perceived crash rate , user-perceived ANR rate , and excessive partial wake locks for all apps,
+and excessive battery usage for watch face apps. 
+
+What are the bad behavior thresholds? 
+
+The crash, ANR, and battery usage core vitals have two bad behavior thresholds:
+one for all sessions across devices and one per device. These thresholds are
+shown in Android vitals. 
+BAD BEHAVIOR THRESHOLD To maximize your title's visibility on Google Play,
+      please keep it under these thresholds. Overall (average across devices) Per phone model Per watch model User-perceived crash rate 1.09% 8% 4% User-perceived ANR rate 0.47% 8% 5% Excessive battery usage 1% - 1% Excessive partial wake locks 5% - - Note: Apps with excessive partial wake locks may see store visibility impact starting from March 1, 2026 .
+For specifics on what partial wake lock use is considered
+excessive, see Excessive partial wake locks . 
+How do core vitals affect my title's visibility on Play? 
+
+If your app or game exceeds a bad behavior threshold, Play may reduce the
+visibility of your title. Play may also show users a warning on your store
+listing. 
+
+Is it possible to have both per-device and overall bad behaviors? Or one but not the other? What do I do if so? 
+
+Yes, all combinations are possible. To improve app quality, fix the crashes and
+ANRs affecting the most users. For better quality on specific devices, fix the
+biggest crash and ANR groups on those devices. If you have both issues, focus
+first on the largest overall crash and ANR clusters. 
+
+I need help to fix my technical issues. Where do I start? 
+
+The following resources resources are provided to help you diagnose and fix
+technical issues in your app or game. 
+Core vitals: 
+User-perceived ANR rate User-perceived crash rate Excessive battery usage Excessive partial wake locks 
+All other vitals: 
+Excessive wakeups Stuck partial wake locks Excessive background Wi-Fi scans Excessive background network
+usage App startup time Slow rendering 
+
+Slow Sessions Low memory killers (LMKs) Permission denials 
+
+I don't want to be surprised by bad behaviors or store listing warnings. How can I get ahead of this? 
+
+Play uses the last 28 days of data to assess your app's quality.
+Android vitals warn you about any problems during that period. 
+
+Regularly check the UI or use the reporting API to integrate data into your
+workflow. 
+
+Set up email alerts in the Play Console for issues. 
+
+Android vitals flags "emerging issues"—problems affecting devices for over 7
+days for crashes and ANRs. This gives you 21 days to address them. 
+
+I have a lot of devices with bad behaviors. How do I make sense of the list? 
+
+Sometimes, device hardware or software problems cause high error rates. Android
+vitals alerts you to possible links between high error rates and things like
+RAM, Android version, and processor type. You can also investigate these links
+yourself using Reach and Devices in the Play Console. 
+
+Android vitals also provides quick access to key device information, such as
+user numbers, revenue, ratings, and reviews. This information is shown in a side
+panel, so you don't need to leave your current page. 
+
+If I fix an issue on a device, how long before warnings stop showing? 
+
+Play checks your app's key performance indicators daily, using a 28-day average.
+When this average improves, Android vitals warnings disappear. Store listing
+warnings may be removed faster if Play's system detects improvement. 
+
+What if I can't fix the issue, or I don't want to do so? 
+
+Ensure you've weighed the costs and lost opportunities from ongoing poor user
+experiences. Bad behavior hurts current users and makes it harder to attract new
+ones. If fixing problems on specific devices isn't practical, reconsider your
+device targeting and exclusion rules. 
+
+Why don't Android vitals issue counts and rates match the issue counts and rates I see from my own or other third-party solutions? 
+
+Android vitals is Play's main source for technical app quality. The number of
+issues and rates may differ from other sources for several reasons: 
+
+Android vitals data comes from the Android system and includes events not
+seen by SDKs, such as: 
+Crashes before SDK initialization 
+
+ANRs before Android 12 
+
+
+Android vitals only counts issues from certified devices and apps installed
+from Google Play. 
+
+Android vitals only uses data from users who agreed to share data. 
+
+To protect user privacy, we only show data if we have enough to make
+anonymous reports. 
+
+Issue rates may be calculated differently. Android vitals shows issues per
+daily active user. 
+For example, Crashlytics counts the number of issues per app session. If
+a user played a game three times in one day and experienced one crash,
+Android vitals would show a 100% crash rate while Crashlytics would show
+a 33% crash rate. 
+
+
+For more information on how data is collected, see the Play Console Help
+Center . 
+
+Can I see my ANR and crashes insights in the IDE? 
+
+Yes, from Android Studio Meerkat , when viewing reports in App Quality Insights, click the Insights tab.
+Gemini provides a summary of the crash, generates insights, and links to useful documentation. If
+you also provide Gemini with access to local code context, Gemini can provide more accurate results,
+relevant next steps, and code suggestions. This helps you reduce the time spent diagnosing and resolving issues.
+See the Android Studio documentation to learn more. 
+
+What is considered a user session and when does it begin and end? 
+
+A user session is defined as the sum of usage activity that occurs in a 24-hour
+period. The 24-hour period starts at midnight Pacific Time (PT) for all
+collected Android vitals metrics. If there is no usage activity recorded on the
+app for the day, a session is not recorded. 
+
+Content and code samples on this page are subject to the licenses described in the Content License . Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates. 
+
+Last updated 2025-11-20 UTC. 
+[[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2025-11-20 UTC."],[],[]] 
+X Follow @AndroidDev on X 
+
+YouTube Check out Android Developers on YouTube 
+
+LinkedIn Connect with the Android Developers community on LinkedIn 
+
+
+More Android 
+
+Android 
+
+Android for Enterprise 
+
+Security 
+
+Source 
+
+News 
+
+Blog 
+
+Podcasts 
+
+
+
+Discover 
+
+Gaming 
+
+Machine Learning 
+
+Health & Fitness 
+
+Camera & Media 
+
+Privacy 
+
+5G 
+
+
+
+Android Devices 
+
+Large screens 
+
+Wear OS 
+
+ChromeOS devices 
+
+Android for cars 
+
+Android TV 
+
+
+
+Releases 
+
+Android 15 
+
+Android 14 
+
+Android 13 
+
+Android 12 
+
+Android 11 
+
+Android 10 
+
+Pie 
+
+
+
+Documentation and Downloads 
+
+Android Studio guide 
+
+Developers guides 
+
+API reference 
+
+Download Studio 
+
+Android NDK 
+
+
+
+Support 
+
+Report platform bug 
+
+Report documentation bug 
+
+Google Play support 
+
+Join research studies 
+
+
+Android 
+
+Chrome 
+
+Firebase 
+
+Google Cloud Platform 
+
+All products 
+
+Privacy 
+
+License 
+
+Brand guidelines 
+
+Manage cookies 
+
+Get news and tips by email Subscribe 
+
+English 
+
+Deutsch 
+
+Español – América Latina 
+
+Français 
+
+Indonesia 
+
+Italiano 
+
+Polski 
+
+Português – Brasil 
+
+Tiếng Việt 
+
+Türkçe 
+
+Русский 
+
+עברית 
+
+العربيّة 
+
+فارسی 
+
+हिंदी 
+
+বাংলা 
+
+ภาษาไทย 
+
+中文 – 简体 
+
+中文 – 繁體 
+
+日本語 
+
+한국어 
